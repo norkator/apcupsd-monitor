@@ -37,6 +37,7 @@ public class UPSTest extends TestCase {
         assertEquals("Start time: 2021-02-16 15:06:17 +0100", ups.getSTART_TIME(this.mockContext));
         assertEquals("Smart-UPS 1000", ups.getMODEL());
         assertEquals("UPS ONLINE", ups.getSTATUS());
+        assertEquals(Boolean.TRUE, ups.isOnline());
         assertEquals("233.0V", ups.getLineVoltageOnlyStr(this.mockContext));
         assertEquals("18.0 Percent of load", ups.getLoadPercentStr(this.mockContext));
         assertEquals("100.0 Percent battery charge", ups.getBatteryChargeLevelStr(this.mockContext));
@@ -66,6 +67,7 @@ public class UPSTest extends TestCase {
         assertEquals("16.0V", ups.getBatteryVoltageOnlyStr(this.mockContext));
         assertEquals("CP900EPFCLCD", ups.getMODEL());
         assertEquals("UPS OL", ups.getSTATUS());
+        assertEquals(Boolean.TRUE, ups.isOnline());
         assertEquals("DSM6-2-25364-191230", ups.getFIRMWARE());
         assertEquals("228.0V", ups.getLineVoltageOnlyStr(this.mockContext));
         assertEquals("24 of load", ups.getLoadPercentStr(this.mockContext));

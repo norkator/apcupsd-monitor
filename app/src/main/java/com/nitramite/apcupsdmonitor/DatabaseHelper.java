@@ -263,7 +263,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
             UPS ups = new UPS();
             ups.setUPS_STATUS_STR(res.getString(15));
             Log.i(TAG, "DatabaseHelper isAnyUpsDown: " + ups.getSTATUS());
-            if (!ups.getSTATUS().contains("ONLINE")) {
+            if (!ups.isOnline()) {
                 isUpsDown = true;
             }
         }
