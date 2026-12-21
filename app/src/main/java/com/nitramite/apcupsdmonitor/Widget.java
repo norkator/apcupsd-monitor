@@ -104,7 +104,7 @@ public class Widget extends AppWidgetProvider {
             upsName.setText(upsArrayList.get(i).getUPS_NAME());
 
             // Set status color
-            if (upsArrayList.get(i).getSTATUS().contains("ONLINE")) {
+            if (upsArrayList.get(i).isOnline()) {
                 upsName.setBackgroundColor(ContextCompat.getColor(context, R.color.bootStrapSuccess));
             } else {
                 upsName.setBackgroundColor(ContextCompat.getColor(context, R.color.bootStrapDanger));
